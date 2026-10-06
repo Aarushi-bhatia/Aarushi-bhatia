@@ -2,9 +2,10 @@
 
 # hi, i'm aarushi
 
-[![Portfolio](https://img.shields.io/badge/aarushibhatia.tech-1a1b27?style=flat-square\&logo=googlechrome\&logoColor=white)](https://aarushibhatia.tech)
-[![LinkedIn](https://img.shields.io/badge/aarushi--bhatia-1a1b27?style=flat-square\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/aarushiaiml)
-[![GitHub](https://img.shields.io/badge/aarushi--bhatia-1a1b27?style=flat-square\&logo=github\&logoColor=white)](https://github.com/Aarushi-bhatia)
+[![Resume](https://img.shields.io/badge/Resume-1a1b27?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1fqktsLN-kOewkL7D1bFXtCpSWV-pFs-H/view?usp=drive_link)
+[![Portfolio](https://img.shields.io/badge/aarushibhatia.tech-1a1b27?style=flat-square&logo=googlechrome&logoColor=white)](https://aarushibhatia.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/aarushi--bhatia-1a1b27?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aarushi25)
+[![GitHub](https://img.shields.io/badge/aarushi--bhatia-1a1b27?style=flat-square&logo=github&logoColor=white)](https://github.com/Aarushi-bhatia)
 
 </div>
 
