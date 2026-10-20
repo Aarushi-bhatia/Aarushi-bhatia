@@ -41,8 +41,8 @@ built an **online assessment platform** using React and Node.js, along with the 
 
 ## things i've built
 
-* **[devpilot](#)** - a terminal-based coding agent that turns github issues into draft prs with human approval
-* **[voiceops](#)** - a voice ai platform for configurable customer-support call workflows
+* **[devpilot](https://github.com/Aarushi-bhatia/devpilot)** - a terminal-based coding agent that turns github issues into draft prs with human approval
+* **[voiceops](https://github.com/Aarushi-bhatia/VoiceOps)** - a voice ai platform for configurable customer-support call workflows
 
 ## currently exploring
 
