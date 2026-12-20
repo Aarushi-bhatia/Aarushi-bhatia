@@ -17,7 +17,7 @@ i've worked across **ai, backend systems, and full-stack products**, including a
 
 these days, i'm particularly interested in **agentic ai, developer tools, and backend systems**.
 
-* currently building with python, c++, react, fastapi and redis
+* currently building with python, c++, react, fastapi and go
 * 1300+ dsa problems solved
 * smart india hackathon '24 finalist
 * outside of code - probably watching friends or overthinking something
